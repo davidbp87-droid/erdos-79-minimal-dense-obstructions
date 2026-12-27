@@ -91,3 +91,13 @@ substance: it was solved non-constructively in 2024/2025.
 - AI disclosure: produced with AI assistance, Muse (Meta) Spark 1.3.
   David Balsa authorized this work and did not personally check the
   mathematics. Not peer reviewed.
+
+## Correction / citation (reviewer note, Erdős Problem a Day review, 2026-12-27, submission h784wm: VERIFIED)
+
+The "minimal dense obstructions" counted above are the spanning
+circuits of the planar rigidity (Laman) matroid; Berg–Jordán (2003)
+gives their structure (reviewer, 2026-12-27). That literature must be
+checked for counts before these numbers are presented as new, and no
+priority over the rigidity-matroid literature is claimed here; the
+counts stand as an exact labelled enumeration. Still finite/partial,
+no prize.
